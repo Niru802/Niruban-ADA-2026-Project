@@ -1,0 +1,9 @@
+# WRDS data (licensed, can't be shared)
+Data/
+
+# Jupyter and Python temporary files
+.ipynb_checkpoints/
+__pycache__/
+
+# macOS
+.DS_Store
