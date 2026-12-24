@@ -8,7 +8,7 @@
 This project tests whether financial and stock-market data can predict which US small or medium-sized firm can become large within the next five years.
 
 - **Report:** `report/Niruban_Report_ADA_2026.pdf`
-- **Video:** https://drive.google.com/file/d/1mVSwKyf_esILO0SZe4YDhtt5mLcg_385/view?usp=sharing
+- **Video:** https://drive.google.com/file/d/11TY5Nx9GJkqP7G66NZB94yJK-H5rRTw6/view?usp=sharing
 
 
 ## Structure
